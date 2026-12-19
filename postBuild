@@ -1,2 +1,2 @@
 #!/bin/bash
-jupyter trust Chaines_de_Markov_anim.ipynb
+jupyter trust Chaines_de_Markov.ipynb
